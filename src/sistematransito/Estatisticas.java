@@ -1,6 +1,6 @@
 package sistematransito;
 
-class Estatistica
+class Estatisticas
 {
     //Declarando Variaveis
     int CodigoCidade;
@@ -8,13 +8,13 @@ class Estatistica
     int QtdAcidentes;
     
     //Método Construtor
-    Estatistica()
+    Estatisticas()
     {
         this(0 ,"",0);
     }
     
     //Metodo Procedimento
-    Estatistica(int CodCidade, String NmCidade, int QtAcidentes)
+    Estatisticas(int CodCidade, String NmCidade, int QtAcidentes)
     {
       CodigoCidade = CodCidade;
       NomeCidade = NmCidade;

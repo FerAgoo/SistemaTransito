@@ -1,17 +1,17 @@
 package sistematransito;
 import javax.swing.JOptionPane;
 
-class Menu_Estatistica
+class Menu_Estatisticas
 {
     public static void main(String [] args)
     {
-        Estatistica[] Estatistica = new Estatistica[10];
+        Estatisticas[] Estatistica = new Estatisticas[10];
         
-        ClasseMetodos m = new ClasseMetodos();
+        Classe_Metodos m = new Classe_Metodos();
         
        for (int i = 0; i < 10; i++)
        {
-           Estatistica[i] = new Estatistica();
+           Estatistica[i] = new Estatisticas();
        }   
            int opc = 0;
            

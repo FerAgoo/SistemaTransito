@@ -1,9 +1,9 @@
 package sistematransito;
 import javax.swing.JOptionPane;
 
-public class ClasseMetodos
+public class Classe_Metodos
 {
-    public Estatistica[] FCADASTRAESTATISTICA(Estatistica[] Estatistica)
+    public Estatisticas[] FCADASTRAESTATISTICA(Estatisticas[] Estatistica)
     {
         for (int i = 0; i<10; i++)
         {
@@ -16,7 +16,7 @@ public class ClasseMetodos
             return Estatistica;
     }
     
-    public void PQTDACIDENTES(Estatistica[] Estatistica)
+    public void PQTDACIDENTES(Estatisticas[] Estatistica)
     {
         for (int i = 0; i<10; i++)
         {
@@ -28,7 +28,7 @@ public class ClasseMetodos
         }
     }
     
-    public void PMAIORMENOR(Estatistica[] Estatistica)
+    public void PMAIORMENOR(Estatisticas[] Estatistica)
     {
         int i = 0;
         int maior = 0;
@@ -49,7 +49,7 @@ public class ClasseMetodos
         System.out.println("O menor numero de acidentes foi: "+menor);
     }
     
-    public void Pacima(Estatistica[] Estatistica)
+    public void Pacima(Estatisticas[] Estatistica)
     {
         double media = 0;
         for (int i = 0; i<10; i++)
