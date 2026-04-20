@@ -19,7 +19,7 @@
 + Maior e menor número de acidentes  
 + Cidades acima da média  
 
-### Funcionalidades   
+## Funcionalidades   
 
 + Cadastrar 10 cidades  
 + Filtrar acidentes entre 100 e 500  
@@ -27,7 +27,7 @@
 + Calcular média  
 + Listar cidades acima da média  
 
-### Execução  
+## Execução  
 
 1. Compile o projeto  
 2. Execute a classe principal  
